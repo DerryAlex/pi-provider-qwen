@@ -1,0 +1,45 @@
+{
+	"name": "@derryalex/pi-provider-qwen",
+	"version": "0.1.0",
+	"description": "Pi provider for Qwen text models via DashScope OpenAI-compatible Chat Completions",
+	"keywords": [
+		"pi-package",
+		"pi-extension",
+		"pi-provider",
+		"qwen",
+		"qwen4",
+		"dashscope",
+		"alibaba"
+	],
+	"homepage": "https://github.com/DerryAlex/pi-provider-qwen#readme",
+	"bugs": {
+		"url": "https://github.com/DerryAlex/pi-provider-qwen/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/DerryAlex/pi-provider-qwen.git"
+	},
+	"license": "MIT",
+	"author": "Buji Xu",
+	"type": "module",
+	"main": "./src/index.ts",
+	"types": "./src/index.ts",
+	"files": [
+		"src",
+		"README.md",
+		"README.zh.md",
+		"LICENSE"
+	],
+	"pi": {
+		"extensions": [
+			"./src/index.ts"
+		]
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-ai": "*",
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"publishConfig": {
+		"access": "public"
+	}
+}
